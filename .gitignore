@@ -3,8 +3,10 @@ target/
 *.jar
 *.class
 
-# Downloads (runtime output)
-downloads/
+# Downloads — ignore content, keep folder structure
+downloads/**
+!downloads/**/
+!downloads/**/.gitkeep
 
 # macOS
 .DS_Store
